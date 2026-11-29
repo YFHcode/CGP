@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T23:17:14.932Z",
+  "updatedAt": "2026-11-29T14:57:27.678Z",
   "metals": {
     "XAU": {
-      "timestamp": 1795907786,
+      "timestamp": 1795964211,
       "metal": "XAU",
       "currency": "USD",
       "exchange": "FOREXCOM",
@@ -27,7 +27,7 @@
       "price_gram_10k": 48.9531
     },
     "XAG": {
-      "timestamp": 1795907713,
+      "timestamp": 1795964226,
       "metal": "XAG",
       "currency": "USD",
       "exchange": "FOREXCOM",
@@ -52,7 +52,7 @@
       "price_gram_10k": 0.5861
     },
     "XPT": {
-      "timestamp": 1795907830,
+      "timestamp": 1795964243,
       "metal": "XPT",
       "currency": "USD",
       "exchange": "gold-api.com",
@@ -61,7 +61,7 @@
       "open_price": 1316.199951,
       "low_price": 1316.199951,
       "high_price": 1316.199951,
-      "open_time": 1795907830,
+      "open_time": 1795964243,
       "price": 1316.199951,
       "ch": 0,
       "chp": 0,
@@ -77,29 +77,29 @@
       "price_gram_10k": 17.632004607600656
     },
     "XPD": {
-      "timestamp": 1795907831,
+      "timestamp": 1795964244,
       "metal": "XPD",
       "currency": "USD",
       "exchange": "gold-api.com",
       "symbol": "XPDUSD",
-      "prev_close_price": 879,
-      "open_price": 879,
-      "low_price": 879,
-      "high_price": 879,
-      "open_time": 1795907831,
-      "price": 879,
+      "prev_close_price": 891,
+      "open_price": 891,
+      "low_price": 891,
+      "high_price": 891,
+      "open_time": 1795964244,
+      "price": 891,
       "ch": 0,
       "chp": 0,
-      "ask": 879,
-      "bid": 879,
-      "price_gram_24k": 28.260506233823996,
-      "price_gram_22k": 25.905464047671995,
-      "price_gram_21k": 24.727942954595996,
-      "price_gram_20k": 23.550421861519997,
-      "price_gram_18k": 21.195379675367995,
-      "price_gram_16k": 18.840337489215997,
-      "price_gram_14k": 16.485295303064,
-      "price_gram_10k": 11.775210930759998
+      "ask": 891,
+      "bid": 891,
+      "price_gram_24k": 28.64631519264753,
+      "price_gram_22k": 26.2591222599269,
+      "price_gram_21k": 25.06552579356659,
+      "price_gram_20k": 23.871929327206278,
+      "price_gram_18k": 21.484736394485648,
+      "price_gram_16k": 19.09754346176502,
+      "price_gram_14k": 16.710350529044394,
+      "price_gram_10k": 11.935964663603139
     }
   }
 }
