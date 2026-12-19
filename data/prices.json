@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T11:25:25.702Z",
+  "updatedAt": "2026-12-19T20:49:55.830Z",
   "metals": {
     "XAU": {
-      "timestamp": 1797679367,
+      "timestamp": 1797713268,
       "metal": "XAU",
       "currency": "USD",
       "exchange": "FOREXCOM",
@@ -27,7 +27,7 @@
       "price_gram_10k": 49.001
     },
     "XAG": {
-      "timestamp": 1797679424,
+      "timestamp": 1797713334,
       "metal": "XAG",
       "currency": "USD",
       "exchange": "FOREXCOM",
@@ -52,7 +52,7 @@
       "price_gram_10k": 0.5747
     },
     "XPT": {
-      "timestamp": 1797679521,
+      "timestamp": 1797713390,
       "metal": "XPT",
       "currency": "USD",
       "exchange": "gold-api.com",
@@ -61,7 +61,7 @@
       "open_price": 1326.349976,
       "low_price": 1326.349976,
       "high_price": 1326.349976,
-      "open_time": 1797679521,
+      "open_time": 1797713390,
       "price": 1326.349976,
       "ch": 0,
       "chp": 0,
@@ -77,7 +77,7 @@
       "price_gram_10k": 17.767975808200752
     },
     "XPD": {
-      "timestamp": 1797679522,
+      "timestamp": 1797713392,
       "metal": "XPD",
       "currency": "USD",
       "exchange": "gold-api.com",
@@ -86,7 +86,7 @@
       "open_price": 924.5,
       "low_price": 924.5,
       "high_price": 924.5,
-      "open_time": 1797679522,
+      "open_time": 1797713392,
       "price": 924.5,
       "ch": 0,
       "chp": 0,
